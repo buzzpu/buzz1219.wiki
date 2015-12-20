@@ -21,12 +21,12 @@ Welcome to the buzz1219 wiki!
 GET /1/post
 ~~~
 
-## Create a post
+## Create a _post
 ~~~
 POST /1/post
 ~~~
 
-### 張貼文章
+### 張貼*文章
 
 
 $ curl -X POST "http://localhost:3000/1/post?title=hello&message=world"
