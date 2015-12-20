@@ -17,9 +17,9 @@ Welcome to the buzz1219 wiki!
 
 ## List POST
 
-===
+~~~
 GET /1/post
-===
+~~~
 
 ### 張貼文章
 
