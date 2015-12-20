@@ -21,6 +21,11 @@ Welcome to the buzz1219 wiki!
 GET /1/post
 ~~~
 
+## Create a post
+~~~
+POST /1/post
+~~~
+
 ### 張貼文章
 
 
