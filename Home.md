@@ -22,11 +22,12 @@ GET /1/post
 ~~~
 
 ## Create a _post_
+### 我是中鏢
 ~~~
 POST /1/post
 ~~~
 
-### 張貼 *文章*
+## 張貼 *文章*
 
 
 $ curl -X POST "http://localhost:3000/1/post?title=hello&message=world"
