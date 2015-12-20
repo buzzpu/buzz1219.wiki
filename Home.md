@@ -14,3 +14,9 @@ Welcome to the buzz1219 wiki!
 | PUT | v1.0 | /1/post/:subject/publish | Public/Login | 將文章公開 | update({ subject: url})
 | PUT | v1.0 | /1/post/:subject/unpublish | Public/Login | 將文章下線 | update({ subject: url})
 | DELETE | v1.0 | /1/post/:id | Admin | 刪除指定文章 | findByIdAndRemove(_id)
+
+
+### 張貼文章
+
+
+$ curl -x:post http://localhost:3000/1/post?title=hello&message=world
