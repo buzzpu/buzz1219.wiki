@@ -19,4 +19,4 @@ Welcome to the buzz1219 wiki!
 ### 張貼文章
 
 
-$ curl -x:post http://localhost:3000/1/post?title=hello&message=world
+$ curl -X POST "http://localhost:3000/1/post?title=hello&message=world"
