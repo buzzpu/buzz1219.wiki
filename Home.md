@@ -22,7 +22,6 @@ GET /1/post
 ~~~
 
 ## Create a _post_
-### 我是中鏢
 ~~~
 POST /1/post
 ~~~
